@@ -12,5 +12,9 @@ los datos quedan en cada celular.
 
 ## Actualizar
 
-La app avisa sola cuando hay una versión nueva: toca **Actualizar** y confirma.
-Tus datos se conservan.
+La app avisa sola cuando hay una versión nueva: toca **Actualizar ahora** y confirma
+en la ventana de Android. Tus datos se conservan. La primera vez, Android pide permitir
+que PesaBulto instale apps.
+
+**Si tienes la 1.0 o la 1.1:** desinstálala una vez antes de instalar la 1.2 (exporta
+antes tus jornadas a Excel). Desde la 1.2 ya no hace falta.
